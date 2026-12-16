@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/krychu84/StarterQC-media/main/img/logo.png" width="420" alt="StarterQC – quality control of mesophilic starter cultures">
+  <img src="https://raw.githubusercontent.com/krychu84/StarterQC-media/main/img/logo_card.png" width="460" alt="StarterQC – quality control of mesophilic starter cultures">
 </p>
 
 # StarterQC – quality control of mesophilic dairy starter cultures
