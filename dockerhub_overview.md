@@ -4,6 +4,11 @@
 
 # StarterQC – quality control of mesophilic dairy starter cultures
 
+<p align="center">
+  <a href="https://krychu84.github.io/StarterQC-media/demo/"><img src="https://img.shields.io/badge/%E2%96%B6%20TRY%20ME-open%20an%20example%20report-34c759?style=for-the-badge" alt="Try me – open an example report in your browser"></a>
+</p>
+<p align="center">A real StarterQC 3.6.0 report of the simulated 5-species demo culture – opens in your browser, nothing to install.</p>
+
 > *"The presence of a gene does not guarantee success – but its absence can guarantee failure."*
 
 **StarterQC** turns an Oxford Nanopore sequencing run of dairy starter cultures (one native barcode per culture) into a
@@ -18,7 +23,7 @@
 This image contains **all software** – nothing has to be installed except Docker, and a run works fully offline.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/krychu84/StarterQC-media/main/img/report_overview.jpg" width="900" alt="StarterQC report – summary page">
+  <a href="https://krychu84.github.io/StarterQC-media/demo/"><img src="https://raw.githubusercontent.com/krychu84/StarterQC-media/main/img/report_overview.jpg" width="900" alt="StarterQC report – summary page"></a>
 </p>
 
 ## What is in the report
@@ -92,7 +97,7 @@ docker run --rm -v "$PWD":/data krych84/starterqc-demo          # copies ./Start
 docker run --rm -it -v starterqc-db:/db -v "$PWD/StarterQC_demo5":/data -e STARTERQC_RUN_NAME=Demo5 krych84/starterqc run
 ```
 
-Expected result: all five species recovered as complete single-contig genomes in about 40 minutes (16 threads).
+Expected result ([see the finished report](https://krychu84.github.io/StarterQC-media/demo/)): all five species recovered as complete single-contig genomes in about 40 minutes (16 threads).
 
 ## Requirements
 
